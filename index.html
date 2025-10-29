@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>My Portfolio</title>
+  <title>My Portfolio - Chibuike</title>
   <style>
     body {
       margin: 0;
@@ -11,13 +11,13 @@
       display: flex;
       justify-content: center;
       align-items: center;
-      height: 100vh;
+      min-height: 100vh;
     }
     .card {
       background: white;
       padding: 40px;
       border-radius: 16px;
-      width: 350px;
+      width: 380px;
       text-align: center;
       box-shadow: 0 6px 26px rgba(0,0,0,0.15);
     }
@@ -38,6 +38,36 @@
       margin-top: 20px;
       font-weight: bold;
     }
+    .projects {
+      text-align: left;
+      margin-top: 30px;
+    }
+    .project-card {
+      background: #f8f9ff;
+      padding: 12px;
+      border-radius: 8px;
+      margin-bottom: 12px;
+      border-left: 4px solid #4f46e5;
+    }
+    .project-card a {
+      text-decoration: none;
+      color: #4f46e5;
+      font-weight: bold;
+    }
+    .social {
+      margin-top: 30px;
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+    }
+    .social a {
+      background: #4f46e5;
+      color: white;
+      padding: 10px 14px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 14px;
+    }
   </style>
 </head>
 
@@ -46,16 +76,31 @@
     <img src="https://via.placeholder.com/120" alt="Profile Photo">
 
     <h2>Chibuike</h2>
-    <p>Frontend Developer | React Learner</p>
-    <p>Web Developer, Software Engineer (Frontend)</p>
+    <p>Frontend Developer (React + JavaScript)</p>
+    <p>Web Developer | Software Engineer (Frontend)</p>
 
     <a href="#projects" class="btn">View My Projects</a>
 
-    <h3 id="projects" style="margin-top: 30px;">Projects</h3>
-    <ul style="list-style: none; padding: 0; text-align: left;">
-      <li><a href="https://demikenc.github.io/weather-app/" target="_blank">🌦️ Weather App</a></li>
-    </ul>
+    <div class="projects" id="projects">
+      <h3>Projects</h3>
 
+      <div class="project-card">
+        🌦️ <a href="https://demikenc.github.io/weather-app/" target="_blank">Weather App</a>
+        <p>Live weather search using real API</p>
+      </div>
+
+      <div class="project-card">
+        🖥️ Portfolio Website
+        <p>You are viewing it now ✅</p>
+      </div>
+
+    </div>
+
+    <div class="social">
+      <a href="https://wa.me/2348063520403" target="_blank">WhatsApp</a>
+      <a href="https://x.com/demikenc" target="_blank">Twitter/X</a>
+      <a href="https://github.com/Demikenc" target="_blank">GitHub</a>
+    </div>
   </div>
 </body>
 </html>
